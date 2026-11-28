@@ -6,7 +6,7 @@ let podaci = null;
 async function ucitajPodatke() {
 
     try {
-        const odgovor = await fetch("../podaci.json");
+        const odgovor = await fetch("podaci.json");
 
         if (!odgovor.ok) {
             throw new Error("Nije moguće učitati podatke.");
