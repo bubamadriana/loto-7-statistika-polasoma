@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="hr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lutrija statistika - Polasoma</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>LUTRIJA STATISTIKA</h1>
+        <p>POLASOMA - STATISTIČKA ANALIZA LOTO 7</p>
+    </header>
+
+    <nav>
+        <a href="#pocetna">POČETNA</a>
+        <a href="#statistika">STATISTIKA</a>
+        <a href="#parovi">PAROVI I TROJKE</a>
+        <a href="#generator">GENERATOR</a>
+        <a href="#rezultati">REZULTATI</a>
+    </nav>
+
+    <main>
+
+        <section id="pocetna">
+            <h2>Dobrodošli na stranicu Lutrija statistika</h2>
+
+            <p>
+                Ova stranica prikazuje statističku analizu povijesnih
+                rezultata hrvatskog Loto 7 izvlačenja.
+            </p>
+
+            <p>
+                Cilj projekta je analizirati učestalost brojeva,
+                najčešće parove i trojke te omogućiti generiranje
+                slučajnih kombinacija.
+            </p>
+
+            <div class="osnovni-podaci">
+                <div>
+                    <h3>Broj izvlačenja</h3>
+                    <p id="broj-izvlacenja">0</p>
+                </div>
+
+                <div>
+                    <h3>Broj analiziranih brojeva</h3>
+                    <p id="broj-brojeva">0</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="statistika">
+            <h2>Statistika brojeva</h2>
+
+            <p>
+                U ovom dijelu prikazana je učestalost svakog broja
+                od 1 do 35.
+            </p>
+
+            <h3>Učestalost svih brojeva</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Broj</th>
+                        <th>Broj pojavljivanja</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablica-ucestalosti"></tbody>
+            </table>
+
+            <h3>Pet najčešćih brojeva</h3>
+            <div id="najcesci-brojevi"></div>
+
+            <h3>Pet najrjeđih brojeva</h3>
+            <div id="najrjedi-brojevi"></div>
+        </section>
+
+        <section id="parovi">
+            <h2>Analiza parova i trojki</h2>
+
+            <h3>Najčešći parovi</h3>
+            <div id="najcesci-parovi"></div>
+
+            <h3>Najčešće trojke</h3>
+            <div id="najcesce-trojke"></div>
+        </section>
+
+        <section id="generator">
+            <h2>Generator slučajnih kombinacija</h2>
+
+            <p>
+                Odaberite koliko slučajnih kombinacija želite generirati.
+            </p>
+
+            <label for="broj-kombinacija">Broj kombinacija:</label>
+
+            <input
+                type="number"
+                id="broj-kombinacija"
+                min="1"
+                max="1000"
+                value="5"
+            >
+
+            <button id="gumb-generator">Generiraj kombinacije</button>
+
+            <div id="generirane-kombinacije"></div>
+        </section>
+
+        <section id="rezultati">
+            <h2>Povijesni rezultati</h2>
+
+            <p>Pregled svih učitanih Loto 7 izvlačenja.</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Datum</th>
+                        <th>Kolo</th>
+                        <th>Izvučeni brojevi</th>
+                        <th>Dodatni broj</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablica-rezultata"></tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
