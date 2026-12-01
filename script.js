@@ -2,6 +2,10 @@
 
 let podaci = null;
 
+function formatDatum(datum) {
+    const [godina, mjesec, dan] = datum.split("-");
+    return `${dan}.${mjesec}.${godina}.`;
+}
 
 async function ucitajPodatke() {
 
@@ -205,7 +209,7 @@ function prikaziRezultate() {
         const redak = document.createElement("tr");
 
         const datum = document.createElement("td");
-        datum.textContent = element.datum;
+       datum.textContent = formatDatum(element.datum);
 
         const kolo = document.createElement("td");
         kolo.textContent = element.kolo;
@@ -226,8 +230,7 @@ function prikaziRezultate() {
 }
 
 
-// Provjera koliko brojeva kombinacija ima zajednickih
-// s pojedinim povijesnim izvlacenjem
+
 
 function provjeriKombinaciju(kombinacija) {
 
@@ -253,7 +256,7 @@ function provjeriKombinaciju(kombinacija) {
 }
 
 
-// Generiranje slucajnih kombinacija
+
 
 function generirajKombinacije() {
 
@@ -320,6 +323,6 @@ document.getElementById("gumb-generator").addEventListener(
 );
 
 
-// Pokretanje ucitavanja podataka nakon otvaranja stranice
+
 
 ucitajPodatke();
