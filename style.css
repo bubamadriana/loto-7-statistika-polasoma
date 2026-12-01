@@ -1,5 +1,5 @@
 
-/* Osnovni izgled stranice */
+
 
 body {
     background-color: #eaf1f5;
@@ -9,7 +9,7 @@ body {
     padding: 0;
 }
 
-/* Zaglavlje */
+
 
 header {
     background-color: #f28c28;
@@ -29,7 +29,7 @@ header p {
     letter-spacing: 1px;
 }
 
-/* Navigacija */
+
 
 nav {
     background-color: #245b83;
@@ -51,7 +51,7 @@ nav a:hover {
     text-decoration: underline;
 }
 
-/* Glavni dio stranice */
+
 
 main {
     width: 85%;
@@ -84,7 +84,7 @@ p {
     line-height: 1.5;
 }
 
-/* Osnovni podaci */
+
 
 .osnovni-podaci {
     display: flex;
@@ -110,7 +110,7 @@ p {
     color: #245b83;
 }
 
-/* Tablice */
+
 
 table {
     width: 100%;
@@ -134,7 +134,7 @@ tr:nth-child(even) {
     background-color: #eaf1f5;
 }
 
-/* Generator */
+
 
 input {
     padding: 8px;
@@ -144,7 +144,7 @@ input {
     font-size: 15px;
 }
 
-/* Uklanjanje strelica iz brojčanog polja */
+
 
 input::-webkit-inner-spin-button,
 input::-webkit-outer-spin-button {
@@ -174,32 +174,6 @@ button:hover {
     margin-top: 20px;
 }
 
-/* Prilagodba za manje ekrane */
 
-@media screen and (max-width: 700px) {
 
-    main {
-        width: 94%;
-    }
 
-    nav a {
-        display: inline-block;
-        margin: 6px;
-    }
-
-    .osnovni-podaci {
-        flex-direction: column;
-    }
-
-    .osnovni-podaci div {
-        width: auto;
-    }
-
-    table {
-        font-size: 12px;
-    }
-
-    th, td {
-        padding: 5px;
-    }
-}
