@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="hr">
 
@@ -14,12 +14,11 @@
 <body>
 
     <header>
-        <h1>LUTRIJA LOTO 7 - POLASOMA </h1>
-        
+        <h1>LUTRIJA LOTO 7 - POLASOMA</h1>
+        <p>Statistička analiza povijesnih rezultata Loto 7</p>
     </header>
 
     <nav>
-      
         <a href="#statistika">STATISTIKA</a>
         <a href="#parovi">PAROVI I TROJKE</a>
         <a href="#generator">GENERATOR</a>
@@ -28,13 +27,25 @@
 
     <main>
 
-
         <section id="statistika">
+
             <h2>Statistika brojeva</h2>
 
             <p>
                 U ovom dijelu prikazana je učestalost svakog broja
                 od 1 do 35.
+            </p>
+
+            <h3>Osnovni podaci</h3>
+
+            <p>
+                Broj izvlačenja:
+                <strong id="broj-izvlacenja">0</strong>
+            </p>
+
+            <p>
+                Ukupno izvučenih brojeva:
+                <strong id="broj-brojeva">0</strong>
             </p>
 
             <h3>Učestalost svih brojeva</h3>
@@ -55,9 +66,12 @@
 
             <h3>Pet najrjeđih brojeva</h3>
             <div id="najrjedi-brojevi"></div>
+
         </section>
 
+
         <section id="parovi">
+
             <h2>Analiza parova i trojki</h2>
 
             <h3>Najčešći parovi</h3>
@@ -65,16 +79,21 @@
 
             <h3>Najčešće trojke</h3>
             <div id="najcesce-trojke"></div>
+
         </section>
 
+
         <section id="generator">
+
             <h2>Generator slučajnih kombinacija</h2>
 
             <p>
                 Odaberite koliko slučajnih kombinacija želite generirati.
             </p>
 
-            <label for="broj-kombinacija">Broj kombinacija:</label>
+            <label for="broj-kombinacija">
+                Broj kombinacija:
+            </label>
 
             <input
                 type="number"
@@ -84,15 +103,22 @@
                 value="5"
             >
 
-            <button id="gumb-generator">Generiraj kombinacije</button>
+            <button id="gumb-generator">
+                Generiraj kombinacije
+            </button>
 
             <div id="generirane-kombinacije"></div>
+
         </section>
 
+
         <section id="rezultati">
+
             <h2>Povijesni rezultati</h2>
 
-            <p>Pregled svih učitanih Loto 7 izvlačenja.</p>
+            <p>
+                Pregled svih učitanih Loto 7 izvlačenja.
+            </p>
 
             <table>
                 <thead>
@@ -106,6 +132,7 @@
 
                 <tbody id="tablica-rezultata"></tbody>
             </table>
+
         </section>
 
     </main>
@@ -113,4 +140,6 @@
     <script src="script.js"></script>
 
 </body>
+
 </html>
+```
