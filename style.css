@@ -1,205 +1,172 @@
-
-
-
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+margin: 0;
+padding: 0;
+box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #DCEEFF;
-    color: #333333;
-    line-height: 1.6;
+font-family: Arial, sans-serif;
+background-color: #DCEEFF;
+color: #333333;
+line-height: 1.6;
 }
 
-
-
 header {
-    background-color: #245B83;
-    color: white;
-    text-align: center;
-    padding: 30px 15px;
+background-color: #245B83;
+color: white;
+text-align: center;
+padding: 30px 15px;
 }
 
 header h1 {
-    font-size: 30px;
-    margin-bottom: 5px;
+font-size: 30px;
+margin-bottom: 5px;
 }
 
 header p {
-    font-size: 16px;
+font-size: 16px;
 }
 
-
-
-
 nav {
-    background-color: #F28C28;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    padding: 12px;
+background-color: #F28C28;
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+padding: 12px;
 }
 
 nav a {
-    color: white;
-    text-decoration: none;
-    padding: 10px 18px;
-    font-weight: bold;
-    transition: background-color 0.3s;
+color: white;
+text-decoration: none;
+padding: 10px 18px;
+font-weight: bold;
+transition: background-color 0.3s;
 }
 
 nav a:hover {
-    background-color: #D87516;
-    border-radius: 5px;
+background-color: #D87516;
+border-radius: 5px;
 }
-
-
-
 
 main {
-    max-width: 1100px;
-    margin: 25px auto;
-    padding: 0 15px;
+max-width: 1100px;
+margin: 25px auto;
+padding: 0 15px;
 }
 
-
-
-
 section {
-    background-color: white;
-    padding: 25px;
-    margin-bottom: 25px;
-    border-radius: 8px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+background-color: white;
+padding: 25px;
+margin-bottom: 25px;
+border-radius: 8px;
+box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
 }
 
 h2 {
-    color: #245B83;
-    margin-bottom: 15px;
-    border-bottom: 2px solid #F28C28;
-    padding-bottom: 8px;
+color: #245B83;
+margin-bottom: 15px;
+border-bottom: 2px solid #F28C28;
+padding-bottom: 8px;
 }
 
 h3 {
-    color: #245B83;
-    margin-top: 20px;
-    margin-bottom: 10px;
+color: #245B83;
+margin-top: 20px;
+margin-bottom: 10px;
 }
 
 p {
-    margin-bottom: 10px;
+margin-bottom: 10px;
 }
 
-
-
-
 table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 15px;
-    background-color: white;
+width: 100%;
+border-collapse: collapse;
+margin-top: 15px;
+background-color: white;
 }
 
 th {
-    background-color: #245B83;
-    color: white;
-    padding: 12px;
-    text-align: center;
+background-color: #245B83;
+color: white;
+padding: 12px;
+text-align: center;
 }
 
 td {
-    border: 1px solid #C5D9EA;
-    padding: 10px;
-    text-align: center;
+border: 1px solid #C5D9EA;
+padding: 10px;
+text-align: center;
 }
 
 tr:nth-child(even) {
-    background-color: #EFF7FF;
+background-color: #EFF7FF;
 }
 
-
-
 input {
-    padding: 10px;
-    width: 100px;
-    border: 1px solid #AFC7DC;
-    border-radius: 5px;
-    margin: 10px 5px;
-    font-size: 15px;
+padding: 10px;
+width: 100px;
+border: 1px solid #AFC7DC;
+border-radius: 5px;
+margin: 10px 5px;
+font-size: 15px;
 }
 
 input::-webkit-inner-spin-button,
 input::-webkit-outer-spin-button {
-    -webkit-appearance: none;
-    margin: 0;
+-webkit-appearance: none;
+margin: 0;
 }
 
 input[type=number] {
-    -moz-appearance: textfield;
-    appearance: textfield;
+-moz-appearance: textfield;
+appearance: textfield;
 }
 
 button {
-    background-color: #F28C28;
-    color: white;
-    border: none;
-    padding: 11px 18px;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 15px;
-    font-weight: bold;
-    transition: background-color 0.3s;
+background-color: #F28C28;
+color: white;
+border: none;
+padding: 11px 18px;
+border-radius: 5px;
+cursor: pointer;
+font-size: 15px;
+font-weight: bold;
+transition: background-color 0.3s;
 }
-
-button:hover {
-    background-color: #D87516;
-}
-
-
-
 
 #generirane-kombinacije {
-    margin-top: 20px;
+margin-top: 20px;
 }
 
 #generirane-kombinacije p {
-    background-color: #EFF7FF;
-    border-left: 4px solid #F28C28;
-    padding: 12px;
-    margin-bottom: 10px;
-    border-radius: 4px;
+background-color: #EFF7FF;
+border-left: 4px solid #F28C28;
+padding: 12px;
+margin-bottom: 10px;
+border-radius: 4px;
 }
-
 
 #najcesci-brojevi p,
 #najrjedi-brojevi p,
 #najcesci-parovi p,
 #najcesce-trojke p {
-    background-color: #EFF7FF;
-    padding: 10px;
-    margin-bottom: 8px;
-    border-left: 4px solid #245B83;
-    border-radius: 4px;
+background-color: #EFF7FF;
+padding: 10px;
+margin-bottom: 8px;
+border-left: 4px solid #245B83;
+border-radius: 4px;
 }
-
-
-
 
 .greska {
-    color: #B00020;
-    background-color: #FFE5E5;
-    padding: 12px;
-    border-radius: 5px;
-    margin-bottom: 15px;
+color: #B00020;
+background-color: #FFE5E5;
+padding: 12px;
+border-radius: 5px;
+margin-bottom: 15px;
 }
 
-
-
-
-    button {
-        margin-top: 10px;
-    }
+button {
+margin-top: 10px;
+}
 }
