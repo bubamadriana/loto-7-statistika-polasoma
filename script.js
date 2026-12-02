@@ -165,42 +165,42 @@ najvisePogodaka = pogodci;
 return najvisePogodaka;
 }
 
+
 function generirajKombinacije() {
-if (podaci === null) {
-alert("Podaci još nisu učitani.");
-return;
+    if (podaci === null) {
+        alert("Podaci još nisu učitani.");
+        return;
+    }
+    const unos = document.getElementById("broj-kombinacija");
+    const brojKombinacija = Number(unos.value);
+    const mjesto = document.getElementById("generirane-kombinacije");
+    mjesto.innerHTML = "";
+    if (!Number.isInteger(brojKombinacija) || brojKombinacija < 1 || brojKombinacija > 1000) {
+        mjesto.textContent = "Unesite cijeli broj od 1 do 1000.";
+        return;
+    }
+    for (let i = 0; i < brojKombinacija; i++) {
+        let kombinacija = [];
+        while (kombinacija.length < 7) {
+            const broj = Math.floor(Math.random() * 35) + 1;
+            if (!kombinacija.includes(broj)) {
+                kombinacija.push(broj);
+            }
+        }
+        kombinacija.sort(function (a, b) {
+            return a - b;
+        });
+        let dodatniBroj;
+        do {
+            dodatniBroj = Math.floor(Math.random() * 35) + 1;
+        } while (kombinacija.includes(dodatniBroj));
+        const pogodci = provjeriKombinaciju(kombinacija);
+        const redak = document.createElement("p");
+        redak.textContent = "Kombinacija " + (i + 1) + ": " + kombinacija.join(", ") + " | Dodatni broj: " + dodatniBroj + " | Najviše povijesnih pogodaka: " + pogodci;
+        mjesto.appendChild(redak);
+    }
 }
-const unos = document.getElementById("broj-kombinacija");
-const brojKombinacija = Number(unos.value);
-const mjesto = document.getElementById("generirane-kombinacije");
-mjesto.innerHTML = "";
-if (!Number.isInteger(brojKombinacija) ||
-brojKombinacija < 1 ||
-brojKombinacija > 1000) {
-mjesto.textContent =
-"Unesite cijeli broj od 1 do 1000.";
-return;
-}
-for (let i = 0; i < brojKombinacija; i++) {
-let kombinacija = [];
-while (kombinacija.length < 7) {
-const broj = Math.floor(Math.random() * 35) + 1;
-if (!kombinacija.includes(broj)) {
-kombinacija.push(broj);
-}
-}
-kombinacija.sort(function (a, b) {
-return a - b;
-});
-const pogodci = provjeriKombinaciju(kombinacija);
-const redak = document.createElement("p");
-redak.textContent =
-"Kombinacija " + (i + 1) + ": " +
-kombinacija.join(", ") +
-" | Najviše povijesnih pogodaka: " + pogodci;
-mjesto.appendChild(redak);
-}
-}
+
 
 document.getElementById("gumb-generator").addEventListener(
 "click",
